@@ -1,4 +1,4 @@
-**Client	****Server**
+**Client     Server**
 
 Chris	Fred
 
